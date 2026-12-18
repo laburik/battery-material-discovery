@@ -1,0 +1,11 @@
+{
+  "candidate_id": "Layered_Ni50Mn33Al17",
+  "diffusivity_cm2_s_300k": 2.542472269690613e-09,
+  "relative_diffusivity_vs_lfp": 25.4247,
+  "md_temps_k": [
+    800,
+    1000
+  ],
+  "msd_converged": false,
+  "notes": "D(800K)=0.00e+00, D(1000K)=3.32e-05 cm^2/s (supercell 42 atoms, 6 Li); Single-T (1000 K) extrapolation with fallback Ea=0.35 eV"
+}

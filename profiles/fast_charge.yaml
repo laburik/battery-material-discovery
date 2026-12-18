@@ -1,0 +1,38 @@
+name: fast_charge
+description: "Profil fast-charging: syarat retensi 2C/1C >= 80%, dV <= 6%, 120 siklus."
+device: auto
+mode: full
+top_k: 5
+skip_md: false
+pybamm_aging_cycles: 120
+
+forbidden_elements:
+  - Co
+  - V
+  - Cr
+  - Cd
+  - Pb
+  - As
+  - Hg
+  - Tl
+  - Be
+  - U
+  - Th
+
+validation1:
+  e_hull_stable_mev: 30.0
+  e_hull_metastable_mev: 50.0
+  max_volume_change_pct: 6.0
+  min_voltage_v: 2.5
+  max_voltage_v: 4.35
+  min_capacity_mah_g: 110.0
+
+validation3:
+  min_retention_2c_vs_1c: 0.80
+  min_cycles_45c: 300.0
+
+cell:
+  np_ratio: 1.10
+  casing_overhead_fraction: 0.14
+
+element_cost_usd_per_kg: {}

@@ -1,0 +1,11 @@
+{
+  "candidate_id": "Layered_Ni67Mn17Al17",
+  "diffusivity_cm2_s_300k": 3.3749663203928484e-15,
+  "relative_diffusivity_vs_lfp": 0.0,
+  "md_temps_k": [
+    800,
+    1000
+  ],
+  "msd_converged": true,
+  "notes": "D(800K)=6.51e-06, D(1000K)=8.47e-05 cm^2/s (supercell 42 atoms, 6 Li); Arrhenius fit Ea=0.884 eV from [800, 1000] K"
+}

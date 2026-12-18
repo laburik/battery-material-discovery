@@ -1,0 +1,11 @@
+{
+  "candidate_id": "Layered_Ni50Mn33Ti17",
+  "diffusivity_cm2_s_300k": 1e-15,
+  "relative_diffusivity_vs_lfp": 0.0,
+  "md_temps_k": [
+    800,
+    1000
+  ],
+  "msd_converged": true,
+  "notes": "D(800K)=7.85e-06, D(1000K)=1.25e-04 cm^2/s (supercell 42 atoms, 6 Li); Arrhenius fit Ea=0.953 eV from [800, 1000] K"
+}

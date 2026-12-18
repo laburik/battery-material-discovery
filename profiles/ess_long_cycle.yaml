@@ -1,0 +1,39 @@
+name: ess_long_cycle
+description: "Profil ESS / PLTS murah & awet: bebas Co DAN bebas Ni, dV <= 5%, V <= 4.25 V, 200 siklus."
+device: auto
+mode: full
+top_k: 5
+skip_md: false
+pybamm_aging_cycles: 200
+
+forbidden_elements:
+  - Co
+  - Ni
+  - V
+  - Cr
+  - Cd
+  - Pb
+  - As
+  - Hg
+  - Tl
+  - Be
+  - U
+  - Th
+
+validation1:
+  e_hull_stable_mev: 30.0
+  e_hull_metastable_mev: 50.0
+  max_volume_change_pct: 5.0
+  min_voltage_v: 2.5
+  max_voltage_v: 4.25
+  min_capacity_mah_g: 100.0
+
+validation3:
+  min_retention_2c_vs_1c: 0.70
+  min_cycles_45c: 500.0
+
+cell:
+  np_ratio: 1.12
+  casing_overhead_fraction: 0.15
+
+element_cost_usd_per_kg: {}

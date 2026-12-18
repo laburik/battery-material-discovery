@@ -1,0 +1,22 @@
+# Virtual environments & local Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter / Google Colab checkpoints
+.ipynb_checkpoints/
+
+# Generated screening outputs (re-created on Colab runs)
+results/
+results_*/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.tmp
+*.log

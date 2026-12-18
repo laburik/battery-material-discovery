@@ -1,0 +1,11 @@
+{
+  "candidate_id": "LFP",
+  "diffusivity_cm2_s_300k": 5.0721753738307876e-09,
+  "relative_diffusivity_vs_lfp": 50.7218,
+  "md_temps_k": [
+    800,
+    1000
+  ],
+  "msd_converged": false,
+  "notes": "D(800K)=0.00e+00, D(1000K)=6.62e-05 cm^2/s (supercell 52 atoms, 4 Li); Single-T (1000 K) extrapolation with fallback Ea=0.35 eV"
+}

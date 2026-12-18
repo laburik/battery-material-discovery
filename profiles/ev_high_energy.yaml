@@ -1,0 +1,38 @@
+name: ev_high_energy
+description: "Profil EV jarak jauh: prioritaskan Wh/kg tinggi (dV <= 8.5%, V <= 4.45 V, 100 siklus)."
+device: auto
+mode: full
+top_k: 5
+skip_md: false
+pybamm_aging_cycles: 100
+
+forbidden_elements:
+  - Co
+  - V
+  - Cr
+  - Cd
+  - Pb
+  - As
+  - Hg
+  - Tl
+  - Be
+  - U
+  - Th
+
+validation1:
+  e_hull_stable_mev: 40.0
+  e_hull_metastable_mev: 65.0
+  max_volume_change_pct: 8.5
+  min_voltage_v: 2.8
+  max_voltage_v: 4.45
+  min_capacity_mah_g: 140.0
+
+validation3:
+  min_retention_2c_vs_1c: 0.65
+  min_cycles_45c: 300.0
+
+cell:
+  np_ratio: 1.08
+  casing_overhead_fraction: 0.12
+
+element_cost_usd_per_kg: {}

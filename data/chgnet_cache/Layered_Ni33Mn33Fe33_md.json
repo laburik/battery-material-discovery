@@ -1,0 +1,11 @@
+{
+  "candidate_id": "Layered_Ni33Mn33Fe33",
+  "diffusivity_cm2_s_300k": 2.2041138144100613e-08,
+  "relative_diffusivity_vs_lfp": 220.4114,
+  "md_temps_k": [
+    800,
+    1000
+  ],
+  "msd_converged": false,
+  "notes": "D(800K)=2.20e-07, D(1000K)=2.88e-04 cm^2/s (supercell 42 atoms, 6 Li); Noisy Arrhenius slope (D(800K)=2.20e-07, D(1000K)=2.88e-04); fallback Ea=0.35 eV"
+}

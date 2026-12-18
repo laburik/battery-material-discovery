@@ -1,0 +1,421 @@
+{
+  "LFP": {
+    "composition": {
+      "Li": 4.0,
+      "Fe": 4.0,
+      "P": 4.0,
+      "O": 16.0
+    },
+    "energy": -210.84133911132812,
+    "n_atoms": 28
+  },
+  "LMO": {
+    "composition": {
+      "Li": 4.0,
+      "Mn": 8.0,
+      "O": 16.0
+    },
+    "energy": -216.68289184570312,
+    "n_atoms": 28
+  },
+  "NMC111": {
+    "composition": {
+      "Li": 6.0,
+      "Co": 2.0,
+      "Ni": 2.0,
+      "Mn": 2.0,
+      "O": 12.0
+    },
+    "energy": -157.17005920410156,
+    "n_atoms": 24
+  },
+  "LMFP_50_50": {
+    "composition": {
+      "Li": 4.0,
+      "Fe": 2.0,
+      "Mn": 2.0,
+      "P": 4.0,
+      "O": 16.0
+    },
+    "energy": -214.4595947265625,
+    "n_atoms": 28
+  },
+  "LMFP_25_75": {
+    "composition": {
+      "Li": 4.0,
+      "Fe": 1.0,
+      "Mn": 3.0,
+      "P": 4.0,
+      "O": 16.0
+    },
+    "energy": -216.26101684570312,
+    "n_atoms": 28
+  },
+  "LNMO_spinel": {
+    "composition": {
+      "Li": 4.0,
+      "Ni": 2.0,
+      "Mn": 6.0,
+      "O": 16.0
+    },
+    "energy": -206.126220703125,
+    "n_atoms": 28
+  },
+  "LMO_Al_12": {
+    "composition": {
+      "Li": 4.0,
+      "Al": 1.0,
+      "Mn": 7.0,
+      "O": 16.0
+    },
+    "energy": -215.26976013183594,
+    "n_atoms": 28
+  },
+  "Layered_Ni50Mn50": {
+    "composition": {
+      "Li": 6.0,
+      "Mn": 3.0,
+      "Ni": 3.0,
+      "O": 12.0
+    },
+    "energy": -160.74806213378906,
+    "n_atoms": 24
+  },
+  "LMFP_75_25": {
+    "composition": {
+      "Li": 4.0,
+      "Mn": 1.0,
+      "Fe": 3.0,
+      "P": 4.0,
+      "O": 16.0
+    },
+    "energy": -212.63583374023438,
+    "n_atoms": 28
+  },
+  "LMP": {
+    "composition": {
+      "Li": 4.0,
+      "Mn": 4.0,
+      "P": 4.0,
+      "O": 16.0
+    },
+    "energy": -218.05845642089844,
+    "n_atoms": 28
+  },
+  "LMFP_Mg25": {
+    "composition": {
+      "Li": 4.0,
+      "Mg": 1.0,
+      "Mn": 1.0,
+      "Fe": 2.0,
+      "P": 4.0,
+      "O": 16.0
+    },
+    "energy": -209.17930603027344,
+    "n_atoms": 28
+  },
+  "LFP_Mg25": {
+    "composition": {
+      "Li": 4.0,
+      "Mg": 1.0,
+      "Fe": 3.0,
+      "P": 4.0,
+      "O": 16.0
+    },
+    "energy": -207.36268615722656,
+    "n_atoms": 28
+  },
+  "LMP_Mg25": {
+    "composition": {
+      "Li": 4.0,
+      "Mg": 1.0,
+      "Mn": 3.0,
+      "P": 4.0,
+      "O": 16.0
+    },
+    "energy": -212.74273681640625,
+    "n_atoms": 28
+  },
+  "LFNP_50_50": {
+    "composition": {
+      "Li": 4.0,
+      "Fe": 2.0,
+      "Ni": 2.0,
+      "P": 4.0,
+      "O": 16.0
+    },
+    "energy": -204.07334899902344,
+    "n_atoms": 28
+  },
+  "LMNP_50_50": {
+    "composition": {
+      "Li": 4.0,
+      "Mn": 2.0,
+      "Ni": 2.0,
+      "P": 4.0,
+      "O": 16.0
+    },
+    "energy": -207.587158203125,
+    "n_atoms": 28
+  },
+  "LMFP_Al25_Si25": {
+    "composition": {
+      "Li": 4.0,
+      "Al": 1.0,
+      "Mn": 1.0,
+      "Fe": 2.0,
+      "Si": 1.0,
+      "P": 3.0,
+      "O": 16.0
+    },
+    "energy": -212.48196411132812,
+    "n_atoms": 28
+  },
+  "LFP_Al25_Si25": {
+    "composition": {
+      "Li": 4.0,
+      "Al": 1.0,
+      "Fe": 3.0,
+      "Si": 1.0,
+      "P": 3.0,
+      "O": 16.0
+    },
+    "energy": -210.6934356689453,
+    "n_atoms": 28
+  },
+  "LMFP_Ti25_Si50": {
+    "composition": {
+      "Li": 4.0,
+      "Mn": 1.0,
+      "Ti": 1.0,
+      "Fe": 2.0,
+      "P": 2.0,
+      "Si": 2.0,
+      "O": 16.0
+    },
+    "energy": -217.53091430664062,
+    "n_atoms": 28
+  },
+  "LMO_Al_25": {
+    "composition": {
+      "Li": 4.0,
+      "Al": 2.0,
+      "Mn": 6.0,
+      "O": 16.0
+    },
+    "energy": -213.17477416992188,
+    "n_atoms": 28
+  },
+  "LMO_Fe_12": {
+    "composition": {
+      "Li": 4.0,
+      "Fe": 1.0,
+      "Mn": 7.0,
+      "O": 16.0
+    },
+    "energy": -215.5592498779297,
+    "n_atoms": 28
+  },
+  "LMO_Fe_25": {
+    "composition": {
+      "Li": 4.0,
+      "Fe": 2.0,
+      "Mn": 6.0,
+      "O": 16.0
+    },
+    "energy": -213.68270874023438,
+    "n_atoms": 28
+  },
+  "LMO_Ni_12": {
+    "composition": {
+      "Li": 4.0,
+      "Ni": 1.0,
+      "Mn": 7.0,
+      "O": 16.0
+    },
+    "energy": -211.71517944335938,
+    "n_atoms": 28
+  },
+  "LMO_Mg_12": {
+    "composition": {
+      "Li": 4.0,
+      "Mg": 1.0,
+      "Mn": 7.0,
+      "O": 16.0
+    },
+    "energy": -211.22421264648438,
+    "n_atoms": 28
+  },
+  "LMO_Ti_12": {
+    "composition": {
+      "Li": 4.0,
+      "Ti": 1.0,
+      "Mn": 7.0,
+      "O": 16.0
+    },
+    "energy": -220.7231903076172,
+    "n_atoms": 28
+  },
+  "LNMO_Fe_12": {
+    "composition": {
+      "Li": 4.0,
+      "Fe": 1.0,
+      "Ni": 2.0,
+      "Mn": 5.0,
+      "O": 16.0
+    },
+    "energy": -204.25595092773438,
+    "n_atoms": 28
+  },
+  "LNMO_Al_12": {
+    "composition": {
+      "Li": 4.0,
+      "Al": 1.0,
+      "Ni": 2.0,
+      "Mn": 5.0,
+      "O": 16.0
+    },
+    "energy": -204.05108642578125,
+    "n_atoms": 28
+  },
+  "LNMO_Ti_12": {
+    "composition": {
+      "Li": 4.0,
+      "Ti": 1.0,
+      "Ni": 2.0,
+      "Mn": 5.0,
+      "O": 16.0
+    },
+    "energy": -209.77349853515625,
+    "n_atoms": 28
+  },
+  "LMO_Fe1_Al1": {
+    "composition": {
+      "Li": 4.0,
+      "Al": 1.0,
+      "Fe": 1.0,
+      "Mn": 6.0,
+      "O": 16.0
+    },
+    "energy": -213.50038146972656,
+    "n_atoms": 28
+  },
+  "Layered_Ni67Mn33": {
+    "composition": {
+      "Li": 6.0,
+      "Mn": 2.0,
+      "Ni": 4.0,
+      "O": 12.0
+    },
+    "energy": -154.30288696289062,
+    "n_atoms": 24
+  },
+  "Layered_Ni83Mn17": {
+    "composition": {
+      "Li": 6.0,
+      "Mn": 1.0,
+      "Ni": 5.0,
+      "O": 12.0
+    },
+    "energy": -147.6995849609375,
+    "n_atoms": 24
+  },
+  "Layered_Ni83Al17": {
+    "composition": {
+      "Li": 6.0,
+      "Al": 1.0,
+      "Ni": 5.0,
+      "O": 12.0
+    },
+    "energy": -145.2318572998047,
+    "n_atoms": 24
+  },
+  "Layered_Ni67Mn17Al17": {
+    "composition": {
+      "Li": 6.0,
+      "Al": 1.0,
+      "Ni": 4.0,
+      "Mn": 1.0,
+      "O": 12.0
+    },
+    "energy": -151.9656219482422,
+    "n_atoms": 24
+  },
+  "Layered_Ni50Mn33Al17": {
+    "composition": {
+      "Li": 6.0,
+      "Al": 1.0,
+      "Ni": 3.0,
+      "Mn": 2.0,
+      "O": 12.0
+    },
+    "energy": -158.5810546875,
+    "n_atoms": 24
+  },
+  "Layered_Ni50Mn33Fe17": {
+    "composition": {
+      "Li": 6.0,
+      "Fe": 1.0,
+      "Ni": 3.0,
+      "Mn": 2.0,
+      "O": 12.0
+    },
+    "energy": -158.71839904785156,
+    "n_atoms": 24
+  },
+  "Layered_Ni50Mn33Ti17": {
+    "composition": {
+      "Li": 6.0,
+      "Ti": 1.0,
+      "Ni": 3.0,
+      "Mn": 2.0,
+      "O": 12.0
+    },
+    "energy": -164.31129455566406,
+    "n_atoms": 24
+  },
+  "Layered_Ni67Mn17Ti17": {
+    "composition": {
+      "Li": 6.0,
+      "Mn": 1.0,
+      "Ni": 4.0,
+      "Ti": 1.0,
+      "O": 12.0
+    },
+    "energy": -157.8574676513672,
+    "n_atoms": 24
+  },
+  "Layered_Ni50Mn33Mg17": {
+    "composition": {
+      "Li": 6.0,
+      "Mg": 1.0,
+      "Ni": 3.0,
+      "Mn": 2.0,
+      "O": 12.0
+    },
+    "energy": -153.50730895996094,
+    "n_atoms": 24
+  },
+  "Layered_Ni67Fe17Mn17": {
+    "composition": {
+      "Li": 6.0,
+      "Fe": 1.0,
+      "Ni": 4.0,
+      "Mn": 1.0,
+      "O": 12.0
+    },
+    "energy": -152.0906219482422,
+    "n_atoms": 24
+  },
+  "Layered_Ni33Mn33Fe33": {
+    "composition": {
+      "Li": 6.0,
+      "Fe": 2.0,
+      "Ni": 2.0,
+      "Mn": 2.0,
+      "O": 12.0
+    },
+    "energy": -161.89654541015625,
+    "n_atoms": 24
+  }
+}

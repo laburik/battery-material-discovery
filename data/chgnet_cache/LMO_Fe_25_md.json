@@ -1,0 +1,11 @@
+{
+  "candidate_id": "LMO_Fe_25",
+  "diffusivity_cm2_s_300k": 1.0751351167909713e-08,
+  "relative_diffusivity_vs_lfp": 107.5135,
+  "md_temps_k": [
+    800,
+    1000
+  ],
+  "msd_converged": true,
+  "notes": "D(800K)=1.90e-05, D(1000K)=4.67e-05 cm^2/s (supercell 52 atoms, 4 Li); Arrhenius fit Ea=0.309 eV from [800, 1000] K"
+}

@@ -1,0 +1,486 @@
+{
+  "Li_bcc": {
+    "composition": {
+      "Li": 2.0
+    },
+    "energy": -3.7581911087036133,
+    "n_atoms": 2
+  },
+  "Fe": {
+    "composition": {
+      "Fe": 2.0
+    },
+    "energy": -16.712841033935547,
+    "n_atoms": 2
+  },
+  "Mn": {
+    "composition": {
+      "Mn": 1.0
+    },
+    "energy": -9.117342948913574,
+    "n_atoms": 1
+  },
+  "Ni": {
+    "composition": {
+      "Ni": 1.0
+    },
+    "energy": -5.746617794036865,
+    "n_atoms": 1
+  },
+  "Co": {
+    "composition": {
+      "Co": 2.0
+    },
+    "energy": -14.058192253112793,
+    "n_atoms": 2
+  },
+  "Al": {
+    "composition": {
+      "Al": 1.0
+    },
+    "energy": -3.6643099784851074,
+    "n_atoms": 1
+  },
+  "Ti": {
+    "composition": {
+      "Ti": 2.0
+    },
+    "energy": -15.635315895080566,
+    "n_atoms": 2
+  },
+  "Mg": {
+    "composition": {
+      "Mg": 2.0
+    },
+    "energy": -3.1918272972106934,
+    "n_atoms": 2
+  },
+  "Si": {
+    "composition": {
+      "Si": 2.0
+    },
+    "energy": -10.627632141113281,
+    "n_atoms": 2
+  },
+  "P": {
+    "composition": {
+      "P": 4.0
+    },
+    "energy": -21.519033432006836,
+    "n_atoms": 4
+  },
+  "O2": {
+    "composition": {
+      "O": 2.0
+    },
+    "energy": -9.637216567993164,
+    "n_atoms": 2
+  },
+  "Li2O": {
+    "composition": {
+      "Li": 2.0,
+      "O": 1.0
+    },
+    "energy": -14.779251098632812,
+    "n_atoms": 3
+  },
+  "FeO": {
+    "composition": {
+      "Fe": 1.0,
+      "O": 1.0
+    },
+    "energy": -16.209871292114258,
+    "n_atoms": 2
+  },
+  "Fe2O3": {
+    "composition": {
+      "Fe": 4.0,
+      "O": 6.0
+    },
+    "energy": -79.20453643798828,
+    "n_atoms": 10
+  },
+  "MnO": {
+    "composition": {
+      "Mn": 1.0,
+      "O": 1.0
+    },
+    "energy": -17.958969116210938,
+    "n_atoms": 2
+  },
+  "MnO2": {
+    "composition": {
+      "Mn": 2.0,
+      "O": 4.0
+    },
+    "energy": -48.55461502075195,
+    "n_atoms": 6
+  },
+  "Mn2O3": {
+    "composition": {
+      "Mn": 4.0,
+      "O": 6.0
+    },
+    "energy": -85.72523498535156,
+    "n_atoms": 10
+  },
+  "NiO": {
+    "composition": {
+      "Ni": 1.0,
+      "O": 1.0
+    },
+    "energy": -12.961228370666504,
+    "n_atoms": 2
+  },
+  "CoO": {
+    "composition": {
+      "Co": 1.0,
+      "O": 1.0
+    },
+    "energy": -14.307028770446777,
+    "n_atoms": 2
+  },
+  "Al2O3": {
+    "composition": {
+      "Al": 4.0,
+      "O": 6.0
+    },
+    "energy": -78.62044525146484,
+    "n_atoms": 10
+  },
+  "TiO2": {
+    "composition": {
+      "Ti": 2.0,
+      "O": 4.0
+    },
+    "energy": -56.332157135009766,
+    "n_atoms": 6
+  },
+  "MgO": {
+    "composition": {
+      "Mg": 1.0,
+      "O": 1.0
+    },
+    "energy": -12.627779006958008,
+    "n_atoms": 2
+  },
+  "SiO2": {
+    "composition": {
+      "Si": 2.0,
+      "O": 4.0
+    },
+    "energy": -48.85509490966797,
+    "n_atoms": 6
+  },
+  "P2O5": {
+    "composition": {
+      "P": 4.0,
+      "O": 10.0
+    },
+    "energy": -103.99964141845703,
+    "n_atoms": 14
+  },
+  "Li3PO4": {
+    "composition": {
+      "Li": 12.0,
+      "P": 4.0,
+      "O": 16.0
+    },
+    "energy": -211.0258026123047,
+    "n_atoms": 32
+  },
+  "FePO4": {
+    "composition": {
+      "Fe": 4.0,
+      "P": 4.0,
+      "O": 16.0
+    },
+    "energy": -189.61099243164062,
+    "n_atoms": 24
+  },
+  "MnPO4": {
+    "composition": {
+      "Mn": 4.0,
+      "P": 4.0,
+      "O": 16.0
+    },
+    "energy": -195.747802734375,
+    "n_atoms": 24
+  },
+  "LiFePO4": {
+    "composition": {
+      "Li": 4.0,
+      "Fe": 4.0,
+      "P": 4.0,
+      "O": 16.0
+    },
+    "energy": -210.84133911132812,
+    "n_atoms": 28
+  },
+  "LiMn2O4": {
+    "composition": {
+      "Li": 2.0,
+      "Mn": 4.0,
+      "O": 8.0
+    },
+    "energy": -108.33894348144531,
+    "n_atoms": 14
+  },
+  "LiNiO2": {
+    "composition": {
+      "Li": 3.0,
+      "Ni": 3.0,
+      "O": 6.0
+    },
+    "energy": -70.47663116455078,
+    "n_atoms": 12
+  },
+  "LiMnPO4": {
+    "composition": {
+      "Li": 4.0,
+      "Mn": 4.0,
+      "P": 4.0,
+      "O": 16.0
+    },
+    "energy": -218.04953002929688,
+    "n_atoms": 28
+  },
+  "LiAlO2": {
+    "composition": {
+      "Li": 3.0,
+      "Al": 3.0,
+      "O": 6.0
+    },
+    "energy": -83.31523132324219,
+    "n_atoms": 12
+  },
+  "LiFeO2": {
+    "composition": {
+      "Li": 3.0,
+      "Fe": 3.0,
+      "O": 6.0
+    },
+    "energy": -83.50430297851562,
+    "n_atoms": 12
+  },
+  "LiTiO2": {
+    "composition": {
+      "Li": 3.0,
+      "Ti": 3.0,
+      "O": 6.0
+    },
+    "energy": -94.25994873046875,
+    "n_atoms": 12
+  },
+  "Li2MnO3": {
+    "composition": {
+      "Li": 8.0,
+      "Mn": 4.0,
+      "O": 12.0
+    },
+    "energy": -162.3912811279297,
+    "n_atoms": 24
+  },
+  "Li2O2": {
+    "composition": {
+      "Li": 4.0,
+      "O": 4.0
+    },
+    "energy": -40.22578430175781,
+    "n_atoms": 8
+  },
+  "AlPO4": {
+    "composition": {
+      "Al": 3.0,
+      "P": 3.0,
+      "O": 12.0
+    },
+    "energy": -142.46510314941406,
+    "n_atoms": 18
+  },
+  "LiMnO2": {
+    "composition": {
+      "Li": 3.0,
+      "Mn": 3.0,
+      "O": 6.0
+    },
+    "energy": -88.31714630126953,
+    "n_atoms": 12
+  },
+  "LiCoO2": {
+    "composition": {
+      "Li": 3.0,
+      "Co": 3.0,
+      "O": 6.0
+    },
+    "energy": -76.42827606201172,
+    "n_atoms": 12
+  },
+  "Li2NiO2": {
+    "composition": {
+      "Ni": 1.0,
+      "Li": 2.0,
+      "O": 2.0
+    },
+    "energy": -27.934219360351562,
+    "n_atoms": 5
+  },
+  "Fe3O4": {
+    "composition": {
+      "Fe": 6.0,
+      "O": 8.0
+    },
+    "energy": -112.08325958251953,
+    "n_atoms": 14
+  },
+  "Mn3O4": {
+    "composition": {
+      "Mn": 6.0,
+      "O": 8.0
+    },
+    "energy": -122.31571960449219,
+    "n_atoms": 14
+  },
+  "Ni3O4": {
+    "composition": {
+      "Ni": 6.0,
+      "O": 8.0
+    },
+    "energy": -88.05325317382812,
+    "n_atoms": 14
+  },
+  "Co3O4": {
+    "composition": {
+      "Co": 6.0,
+      "O": 8.0
+    },
+    "energy": -99.43045806884766,
+    "n_atoms": 14
+  },
+  "MgFe2O4": {
+    "composition": {
+      "Fe": 4.0,
+      "Mg": 2.0,
+      "O": 8.0
+    },
+    "energy": -105.38899230957031,
+    "n_atoms": 14
+  },
+  "MgMn2O4": {
+    "composition": {
+      "Mg": 2.0,
+      "Mn": 4.0,
+      "O": 8.0
+    },
+    "energy": -111.05078125,
+    "n_atoms": 14
+  },
+  "MgAl2O4": {
+    "composition": {
+      "Al": 4.0,
+      "Mg": 2.0,
+      "O": 8.0
+    },
+    "energy": -104.8173828125,
+    "n_atoms": 14
+  },
+  "MgTi2O4": {
+    "composition": {
+      "Mg": 2.0,
+      "O": 8.0,
+      "Ti": 4.0
+    },
+    "energy": -119.07825469970703,
+    "n_atoms": 14
+  },
+  "NiFe2O4": {
+    "composition": {
+      "Fe": 4.0,
+      "Ni": 2.0,
+      "O": 8.0
+    },
+    "energy": -105.22002410888672,
+    "n_atoms": 14
+  },
+  "NiMn2O4": {
+    "composition": {
+      "Mn": 4.0,
+      "Ni": 2.0,
+      "O": 8.0
+    },
+    "energy": -111.73723602294922,
+    "n_atoms": 14
+  },
+  "NiAl2O4": {
+    "composition": {
+      "Al": 4.0,
+      "Ni": 2.0,
+      "O": 8.0
+    },
+    "energy": -104.68973541259766,
+    "n_atoms": 14
+  },
+  "FeAl2O4": {
+    "composition": {
+      "Al": 4.0,
+      "Fe": 2.0,
+      "O": 8.0
+    },
+    "energy": -111.54496002197266,
+    "n_atoms": 14
+  },
+  "MnAl2O4": {
+    "composition": {
+      "Al": 4.0,
+      "Mn": 2.0,
+      "O": 8.0
+    },
+    "energy": -114.98595428466797,
+    "n_atoms": 14
+  },
+  "LiTi2O4": {
+    "composition": {
+      "Li": 2.0,
+      "O": 8.0,
+      "Ti": 4.0
+    },
+    "energy": -120.08413696289062,
+    "n_atoms": 14
+  },
+  "FeTiO3": {
+    "composition": {
+      "Fe": 2.0,
+      "O": 6.0,
+      "Ti": 2.0
+    },
+    "energy": -89.2567367553711,
+    "n_atoms": 10
+  },
+  "MnTiO3": {
+    "composition": {
+      "Mn": 2.0,
+      "O": 6.0,
+      "Ti": 2.0
+    },
+    "energy": -92.90200805664062,
+    "n_atoms": 10
+  },
+  "NiTiO3": {
+    "composition": {
+      "Ni": 2.0,
+      "O": 6.0,
+      "Ti": 2.0
+    },
+    "energy": -82.50763702392578,
+    "n_atoms": 10
+  },
+  "MgTiO3": {
+    "composition": {
+      "Mg": 2.0,
+      "O": 6.0,
+      "Ti": 2.0
+    },
+    "energy": -82.03486633300781,
+    "n_atoms": 10
+  }
+}

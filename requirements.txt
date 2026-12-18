@@ -1,0 +1,14 @@
+# Cross-platform dependencies for CHGNet + PyBaMM Battery Cathode Research Toolkit
+# On Google Colab (T4 GPU), use `pip install -r requirements-colab.txt` to preserve
+# Colab's preinstalled CUDA-enabled PyTorch and scientific stack.
+torch>=2.1.0
+chgnet>=0.3.8
+pymatgen>=2024.5.1
+ase>=3.22.1
+pybamm>=24.5
+pyyaml>=6.0
+numpy>=1.26.0
+scipy>=1.11.0
+pandas>=2.0.0
+matplotlib>=3.8.0
+pytest>=8.0.0
